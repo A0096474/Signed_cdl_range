@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "NCQPCr72LUg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\vpino\\OneDrive\\Documents\\cAlgo\\Sources\\Indicators\\SignedCdlRange\\SignedCdlRange\\SignedCdlRange.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\vpino\\.nuget\\packages\\ctrader.automate\\1.0.16\\ctrader.automate.1.0.16.nupkg.sha512",
+    "C:\\Users\\vpino\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.36\\microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\vpino\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.36\\microsoft.windowsdesktop.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\vpino\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.36\\microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512"
+  ],
+  "logs": []
+}
